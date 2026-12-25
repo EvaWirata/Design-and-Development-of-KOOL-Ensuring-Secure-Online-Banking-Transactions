@@ -7,3 +7,5 @@ Purpose:
 KOOL aims to offer users a secure and efficient banking solution for managing financial transactions. The application enables users to perform deposits, withdrawals, and real-time balance updates while maintaining comprehensive transaction records. By incorporating robust security mechanisms, KOOL ensures the confidentiality and integrity of financial operations, preventing unauthorized access and potential fraud. 
 
 <img width="4608" height="3456" alt="ACCA Poster Online Banking CS2  - Wirata K" src="https://github.com/user-attachments/assets/de4b6f92-4105-4ef1-bf23-cbc168cd1d10" />
+
+www.linkedin.com/in/ava-korkitcharoenkul
