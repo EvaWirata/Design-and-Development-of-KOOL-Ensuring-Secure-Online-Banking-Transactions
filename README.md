@@ -11,4 +11,11 @@ KOOL aims to offer users a secure and efficient banking solution for managing fi
 
 
 
+## **Technologies Used**
+
+<img width="511" height="384" alt="image" src="https://github.com/user-attachments/assets/53b7e046-be4a-40de-a3c4-9eeed6ba8e46" />
+<img width="579" height="325" alt="image" src="https://github.com/user-attachments/assets/f9a97e88-b919-44e0-a78d-271e3d7883a7" />
+
+
+
 ### www.linkedin.com/in/ava-korkitcharoenkul
