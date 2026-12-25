@@ -38,6 +38,23 @@ Option 4 allows the user existing program.
 
 
 
+# **Object-Oriented Programming (OOP)**
+
+**Object-Oriented Programming (OOP)** is a programming paradigm that organizes software design around objects, which are instances of classes. Objects contain data (attributes) and behavior (methods) that operate on the data. OOP helps in creating modular, reusable, and maintainable code.
+OOP is based on four key principles:
+**Encapsulation –** Bundling data and methods together while restricting direct access to some details.
+**Abstraction –** Hiding complex implementation details and exposing only the necessary parts.
+**Inheritance –** Allowing a class to inherit properties and methods from another class.
+**Polymorphism –** Allowing objects to take multiple forms by using a common interface.
+
+<img width="1200" height="762" alt="image" src="https://github.com/user-attachments/assets/773a53b5-ce49-41d8-b7a3-36ff2b1be7c6" />
+
+
+
+
+
+
+
 
 
 
